@@ -1,0 +1,9 @@
+# .github/metadata.yaml
+description: "Shared root namespace for the Dutch state's identifiers."
+topics:
+  - standards
+  - netherlands
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
