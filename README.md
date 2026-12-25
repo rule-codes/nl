@@ -1,4 +1,4 @@
-# nl
+# nl-publications
 
 Use this package only through the packages that declare the Dutch state's identifiers: nl-bsn, nl-rsin, nl-kvk-number, nl-btw-id and nl-bwb.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/nl", branch: "main")`
-- `.product(name: "NL", package: "nl")`
+- `.package(url: "https://github.com/rule-codes/nl-publications", branch: "main")`
+- `.product(name: "NL", package: "nl-publications")`
 
 ## Products
 
@@ -22,9 +22,3 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
-
-## Interface
-
-### NL
-
-- `NL` (enum)
